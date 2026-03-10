@@ -1,0 +1,12 @@
+{
+  "name": "kql",
+  "description": "KQL MCP server for composable Kusto queries, CSV conversion, and ADX visualization",
+  "version": "0.1.0",
+  "keywords": [
+    "kql",
+    "kusto",
+    "adx",
+    "azure-data-explorer",
+    "query"
+  ]
+}

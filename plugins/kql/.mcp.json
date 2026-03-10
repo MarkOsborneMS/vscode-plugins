@@ -1,0 +1,26 @@
+{
+  "mcpServers": {
+    "kql": {
+      "command": "dnx",
+      "args": [
+        "DevDiv.KqlMcp",
+        "-y",
+        "--prerelease",
+        "--source",
+        "https://devdiv.pkgs.visualstudio.com/Engineering/_packaging/DevDivKustoMCP/nuget/v3/index.json",
+        "--",
+        "mcp"
+      ],
+      "tools": ["*"]
+    },
+    "azure-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@azure/mcp@latest",
+        "server",
+        "start"
+      ]
+    }
+  }
+}
